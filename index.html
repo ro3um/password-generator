@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Безкоштовний генератор надійних паролів">
+    <meta name="theme-color" content="#2563eb">
+
+    <title>Генератор Паролів</title>
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="card">
+
+    <h1>🔐 Генератор Паролів</h1>
+
+    <div class="length-section">
+
+        <label for="length-input">Довжина пароля</label>
+
+        <div class="length-control">
+
+            <button onclick="changeLength(-1)">−</button>
+
+            <input
+                type="number"
+                id="length-input"
+                min="8"
+                max="20"
+                value="12"
+            >
+
+            <button onclick="changeLength(1)">+</button>
+
+        </div>
+
+        <input
+            type="range"
+            id="length-slider"
+            min="8"
+            max="20"
+            value="12"
+            aria-label="Довжина пароля"
+        >
+
+    </div>
+
+    <div class="password-container">
+
+        <input
+            type="text"
+            id="password-output"
+            readonly
+        >
+
+        <button
+            class="refresh"
+            onclick="generatePassword()">
+            ↻
+        </button>
+
+    </div>
+
+    <div id="strength"></div>
+
+    <div id="message"></div>
+
+    <div class="actions">
+
+        <button
+            class="generate"
+            onclick="generatePassword()">
+            Згенерувати
+        </button>
+
+        <button
+            class="copy"
+            onclick="copyPassword()">
+            Копіювати
+        </button>
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

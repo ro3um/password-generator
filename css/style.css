@@ -1,0 +1,222 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --success: #16a34a;
+    --bg: #f4f7fb;
+    --border: #dbe3ea;
+    --text: #1e293b;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Segoe UI, sans-serif;
+
+    padding: 15px;
+}
+
+.card {
+    width: 100%;
+    max-width: 460px;
+
+    background: white;
+
+    border-radius: 16px;
+
+    padding: 28px;
+
+    box-shadow:
+        0 10px 35px rgba(0,0,0,.08);
+}
+
+h1 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 25px;
+    color: var(--text);
+}
+
+.length-section {
+    margin-bottom: 20px;
+}
+
+.length-section label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.length-control {
+    display: flex;
+    gap: 8px;
+}
+
+.length-control button {
+
+    width: 48px;
+    height: 48px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: var(--primary);
+    color: white;
+
+    font-size: 22px;
+
+    cursor: pointer;
+}
+
+.length-control input {
+
+    flex: 1;
+
+    height: 48px;
+
+    text-align: center;
+
+    border: 1px solid var(--border);
+
+    border-radius: 10px;
+
+    font-size: 18px;
+}
+
+#length-slider {
+    display: block;
+    width: 100%;
+    margin: 14px 0 0;
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+#length-slider:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 4px;
+}
+
+.password-container {
+
+    display: flex;
+
+    gap: 8px;
+
+    margin-bottom: 15px;
+}
+
+#password-output {
+
+    flex: 1;
+
+    height: 52px;
+
+    border: 2px solid var(--primary);
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    font-size: 18px;
+
+    font-weight: 600;
+}
+
+.refresh {
+
+    width: 52px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: var(--primary);
+
+    color: white;
+
+    font-size: 20px;
+
+    cursor: pointer;
+}
+
+#strength {
+
+    margin-bottom: 10px;
+
+    text-align: center;
+    font-weight: 600;
+}
+
+#message {
+
+    min-height: 22px;
+
+    text-align: center;
+
+    color: var(--success);
+
+    margin-bottom: 15px;
+}
+
+.actions {
+
+    display: flex;
+
+    gap: 10px;
+}
+
+.actions button {
+
+    flex: 1;
+
+    height: 54px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.generate {
+    background: var(--primary);
+}
+
+.copy {
+    background: var(--success);
+}
+
+button:hover {
+    opacity: .9;
+}
+
+@media (max-width: 480px) {
+
+    .card {
+        padding: 20px;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .actions button {
+        width: 100%;
+    }
+}
