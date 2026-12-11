@@ -1,4 +1,4 @@
-const LOWER_CASE = 'abcdefghijkmnopqrstuvwxyz';
+const LOWER_CASE = 'abcdefghijkmnpqrstuvwxyz';
 const UPPER_CASE = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
 const NUMBERS = '0123456789';
 const SPECIAL_CHARS = '!@#$%&*()';
