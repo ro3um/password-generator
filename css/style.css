@@ -106,6 +106,56 @@ h1 {
     outline-offset: 4px;
 }
 
+.option-toggle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 18px;
+    color: var(--text);
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+}
+
+.option-toggle input {
+    appearance: none;
+    position: relative;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 24px;
+    margin: 0;
+    border: 0;
+    border-radius: 12px;
+    background: #cbd5e1;
+    cursor: pointer;
+    transition: background-color .2s;
+}
+
+.option-toggle input::before {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: white;
+    content: "";
+    transition: transform .2s;
+}
+
+.option-toggle input:checked {
+    background: var(--primary);
+}
+
+.option-toggle input:checked::before {
+    transform: translateX(20px);
+}
+
+.option-toggle input:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+}
+
 .password-container {
 
     display: flex;
@@ -165,7 +215,7 @@ h1 {
 
     color: var(--success);
 
-    margin-bottom: 15px;
+    margin-top: 15px;
 }
 
 .actions {

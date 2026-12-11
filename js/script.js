@@ -116,20 +116,28 @@ function generatePassword() {
     }
     document.getElementById('length-slider').value = passwordLength;
 
+    const includeSpecial =
+        document.getElementById('include-special').checked;
+
     const allChars =
         LOWER_CASE +
         UPPER_CASE +
         NUMBERS +
-        SPECIAL_CHARS;
+        (includeSpecial ? SPECIAL_CHARS : '');
 
     let password = [];
 
     const requiredChars = [
         LOWER_CASE[secureRandom(LOWER_CASE.length)],
         UPPER_CASE[secureRandom(UPPER_CASE.length)],
-        NUMBERS[secureRandom(NUMBERS.length)],
-        SPECIAL_CHARS[secureRandom(SPECIAL_CHARS.length)]
+        NUMBERS[secureRandom(NUMBERS.length)]
     ];
+
+    if (includeSpecial) {
+        requiredChars.push(
+            SPECIAL_CHARS[secureRandom(SPECIAL_CHARS.length)]
+        );
+    }
 
     requiredChars.forEach(char => {
 
@@ -256,6 +264,10 @@ document
             value
         );
     });
+
+document
+    .getElementById('include-special')
+    .addEventListener('change', generatePassword);
 
 window.addEventListener('load', () => {
     evaluateStrength(12);
